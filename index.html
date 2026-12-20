@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumi · 隐私政策与服务条款</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #ec4899;
+      --accent-soft: #fdf2f8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f19;
+        --card: #151c2c;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #273244;
+        --accent: #f472b6;
+        --accent-soft: rgba(244, 114, 182, 0.16);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+        "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Lumi 隐私政策与服务条款</h1>
+      <div class="badge">生效与更新日期：2026年12月20日</div>
+      <p class="lead">
+        我们非常重视你与另一半的个人隐私与数据安全。本页面说明 Lumi（一对一专属情侣聊天与纪念日空间）如何收集、使用、保护及删除你的个人数据。
+      </p>
+    </header>
+
+    <section>
+      <h2>一、我们收集的信息</h2>
+      <p>为提供私密的一对一即时聊天、纪念日记录与提醒服务，Lumi 仅收集实现核心功能所需的最小化信息：</p>
+      <ul>
+        <li><strong>账号与基本资料</strong>：电子邮箱地址、昵称（用户名）以及你主动上传的头像图片。</li>
+        <li><strong>聊天与媒体内容</strong>：你在专属聊天室中发送的文字、图片、语音、短视频、贴纸、表情回应及已读状态。</li>
+        <li><strong>情侣空间与纪念日</strong>：双方配对绑定信息、在一起/结婚起始日期、纪念日标题、日期、备注与提醒偏好。</li>
+        <li><strong>离线推送令牌</strong>：在你授权通知权限后生成的 Expo Push Token，仅用于向你的设备送达新消息通知。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>二、数据用途与安全保护</h2>
+      <ul>
+        <li><strong>仅限核心服务使用</strong>：数据仅用于身份认证、实时同步双方聊天与纪念日记录，以及触发你开启的新消息与纪念日提醒。</li>
+        <li><strong>传输加密与行级权限隔离</strong>：全部网络请求均采用 HTTPS/TLS 加密；云端数据库启用严格的 RLS 行级安全策略，仅允许完成配对的双方读写彼此的数据。</li>
+        <li><strong>私密媒体访问控制</strong>：聊天图片、语音与短视频保存在私密存储桶（chat-media），仅通过短期签名链接提供给会话成员。</li>
+        <li><strong>零广告与零数据交易</strong>：Lumi 不含任何第三方广告或跨应用追踪 SDK，绝不向第三方出售或共享你的个人数据。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>三、系统权限说明</h2>
+      <ul>
+        <li><strong>相册与相机</strong>：仅在你主动更换头像、发送图片/视频、设置聊天壁纸或添加自定义贴纸时使用。</li>
+        <li><strong>麦克风</strong>：仅在你主动录制语音消息时使用，不会在后台录音。</li>
+        <li><strong>通知权限</strong>：用于发送离线聊天通知与本地定时纪念日提醒，你可随时在 iPhone 系统设置中管理。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>四、你的控制权：解除绑定与永久删除账号</h2>
+      <ul>
+        <li><strong>随时解除情侣绑定</strong>：在应用内「我的 → 情侣空间信息」点击「解除情侣绑定」，即可解除当前一对一绑定并清除共享纪念日，解绑后双方均可重新配对。</li>
+        <li><strong>随时永久删除账号</strong>：在应用内「我的」页面底部点击「删除账号」，经二次确认后系统将永久注销你的账号，解除情侣绑定并清理个人头像、自定义贴纸与账号资料（删除后无法恢复）。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>五、服务条款</h2>
+      <p>
+        请妥善保管你的账号密码与 6 位情侣配对码，并遵守所在地区法律法规，不得利用 Lumi 传输违法违规内容。我们可能随功能更新修订本政策，最新版本将在此页面及应用内同步公布。
+      </p>
+    </section>
+
+    <section>
+      <h2>六、联系我们</h2>
+      <p>
+        如对本隐私政策、数据安全或账号删除有任何疑问，请通过邮件联系我们：
+        <a href="mailto:lumichat.support@gmail.com">lumichat.support@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Lumi · Privacy Policy &amp; Terms of Service
+    </footer>
+  </main>
+</body>
+</html>
